@@ -1,5 +1,48 @@
 {
-  "PRODUCTS": {},
+  "PRODUCTS": {
+    "1797511900232": {
+      "name": "كود كيار",
+      "price": 2300,
+      "description": "لباس تركي",
+      "category": "",
+      "stock": 0,
+      "featured": false,
+      "availableColors": [
+        "أبيض"
+      ],
+      "availableSizes": [
+        "39",
+        "40"
+      ],
+      "ageRanges": [],
+      "colorImages": {
+        "أبيض": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/family-corner/main/images/product-1797511900232-أبيض-1797512142011-STOREMASTER-WhatsApp-QR-correct-icon.png"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": "",
+              "ageTo": "",
+              "size": "39"
+            },
+            {
+              "ageFrom": "",
+              "ageTo": "",
+              "size": "40"
+            }
+          ]
+        }
+      },
+      "sizeGuide": {
+        "enabled": false,
+        "guide": {}
+      },
+      "createdAt": "2026-12-17T12:51:40.232Z",
+      "image": "https://raw.githubusercontent.com/one-wil/family-corner/main/images/product-1797511900232-1797512035900-STOREMASTER-WhatsApp-QR-correct-icon.png",
+      "updatedAt": "2026-12-17T12:55:25.563Z"
+    }
+  },
   "PRODUCT_ORDER": {},
   "DELIVERY_PRICES": {
     "01 - أدرار": {
